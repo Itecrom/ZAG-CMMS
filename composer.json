@@ -1,0 +1,7 @@
+{
+  "name": "zag/cmms",
+  "description": "ZAG Church Members Management System - local workspace dependencies",
+  "require": {
+    "dompdf/dompdf": "^2.0"
+  }
+}
